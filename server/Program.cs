@@ -1,2 +1,9 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using System;
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine("Добро пожаловать в программу!");
+        Console.WriteLine("ФИО: Богданов Иван Антонович");
+    }
+    }
